@@ -40,7 +40,7 @@ Effect is currently unknown.
 ### Type
 Floating Point
 ### Description
-Affects the speed at which the helicopter reaches the [Max YawRate](#Max-YawRate) value while holding the turn left and turn right keys. The rate at which the helicopter returns to zero turn speed when not holding the turn left or turn right keys is unaffected.
+Affects the speed at which the helicopter reaches the [Max YawRate](#Max-YawRate) value while holding the turn left and turn right keys. [MaxBank (10 = 1 deg)](#MaxBank-10--1-deg) handles tilt angles independently. The rate at which the helicopter returns to zero turn speed when not holding the turn left or turn right keys is unaffected.
 
 ## RollRate
 ### Range
