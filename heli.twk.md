@@ -112,7 +112,7 @@ The maximum amount of damage the helicopter can take before being destroyed. Div
 ### Type
 Floating Point
 ### Description
-The maximum amount of fuel the helicopter can hold. Divide by [Fuel Rate(gal/hr)](#Fuel-Rategalhr) to get thee number of hours in real time that it will take to go from 100% fuel to 0%. Since in game refueling is done with only whole integers, non integer fuel values cannot be refueled to 100% and values less than 1 can not be refueled at all.
+The maximum amount of fuel the helicopter can hold. Divide by [Fuel Rate(gal/hr)](#Fuel-Rategalhr) to get the number of hours in real time that it will take to go from 100% fuel to 0%. Since in game refueling is done with only whole integers, non integer fuel values cannot be refueled to 100% and values less than 1 can not be refueled at all.
 
 ## Repair Rate ($/damage)
 ### Range
