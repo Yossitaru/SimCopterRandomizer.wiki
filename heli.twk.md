@@ -56,7 +56,7 @@ Effect is currently unknown.
 ### Type
 Floating Point
 ### Description
-Affects the rate at which the helicopter reaches the [MaxSlide](#MaxSlide) value while holding the slide left and slide right keys. Rate at which the helicopter returns to zero slide and and speed when not holding the slide left or slide right keys is unaffected.
+Affects the rate at which the helicopter reaches the [MaxSlide](#MaxSlide) value while holding the slide left and slide right keys. Rate at which the helicopter returns to zero slide and speed when not holding the slide left or slide right keys is unaffected.
 
 ## ClimbRate
 ### Range
