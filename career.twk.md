@@ -16,7 +16,7 @@ Affects the difficulty of missions spawned in this city, such as number of VIPs 
 ### Type
 Integer
 ### Description
-Affects the frequency at which Fire missions spawn. Identical to the corresponding slider in User Game City Settings.
+Affects the frequency at which fire missions spawn. Identical to the corresponding slider in User Game City Settings.
 
 ## Crime
 ### Range
@@ -24,7 +24,7 @@ Affects the frequency at which Fire missions spawn. Identical to the correspondi
 ### Type
 Integer
 ### Description
-Affects the frequency at which Crime missions spawn. Identical to the corresponding slider in User Game City Settings.
+Affects the frequency at which crime missions spawn. Identical to the corresponding slider in User Game City Settings.
 
 ## Rescue
 ### Range
@@ -32,7 +32,7 @@ Affects the frequency at which Crime missions spawn. Identical to the correspond
 ### Type
 Integer
 ### Description
-Affects the frequency at which Rescue missions spawn. Identical to the corresponding slider in User Game City Settings.
+Affects the frequency at which rescue missions spawn. Identical to the corresponding slider in User Game City Settings.
 
 ## Riot
 ### Range
@@ -40,7 +40,7 @@ Affects the frequency at which Rescue missions spawn. Identical to the correspon
 ### Type
 Integer
 ### Description
-Affects the frequency at which Riot missions spawn. Identical to the corresponding slider in User Game City Settings.
+Affects the frequency at which riot missions spawn. Identical to the corresponding slider in User Game City Settings.
 
 ## Traffic
 ### Range
@@ -48,7 +48,7 @@ Affects the frequency at which Riot missions spawn. Identical to the correspondi
 ### Type
 Integer
 ### Description
-Affects the frequency at which Traffic missions spawn. Identical to the corresponding slider in User Game City Settings.
+Affects the frequency at which traffic missions spawn. Identical to the corresponding slider in User Game City Settings.
 
 ## MedEvac
 ### Range
@@ -56,7 +56,7 @@ Affects the frequency at which Traffic missions spawn. Identical to the correspo
 ### Type
 Integer
 ### Description
-Affects the frequency at which Medical Evacuation missions spawn. Identical to the corresponding slider in User Game City Settings.
+Affects the frequency at which medical evacuation missions spawn. Identical to the corresponding slider in User Game City Settings.
 
 ## Transport
 ### Range
@@ -64,7 +64,7 @@ Affects the frequency at which Medical Evacuation missions spawn. Identical to t
 ### Type
 Integer
 ### Description
-Affects the frequency at which Transport missions spawn. Identical to the corresponding slider in User Game City Settings.
+Affects the frequency at which transport missions spawn. Identical to the corresponding slider in User Game City Settings.
 
 ## Day or Night
 ### Range
