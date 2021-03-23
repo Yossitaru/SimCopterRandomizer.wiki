@@ -2,7 +2,7 @@
 This file contains the city settings for all 30 cities in Career Mode. Every city contains the same Labels.
 
 # Labels
-## Difficulty
+## Difficulty (0-3)
 ### Range
 0-3
 ### Type
