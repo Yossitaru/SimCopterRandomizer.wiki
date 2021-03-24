@@ -1,7 +1,7 @@
 # Contents
 This file contains the remaining fire settings that aren't covered in the sim3d.twk.
 
-#Fire Parameters Labels
+# Fire Parameters Labels
 ## Douse Points
 ### Range
 10-128
