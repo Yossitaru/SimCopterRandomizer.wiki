@@ -72,7 +72,7 @@ Affects the frequency at which transport missions spawn. Identical to the corres
 ### Type
 Integer
 ### Description
-Determines if the city loads in at day time or night time. 0 is night, 1 is day. Can be changed during play with Ctrl+D.
+Determines if the city loads in at day time or night time. 0 is night, 1 is day. Can be changed during play with Ctrl+D. City0 "Sea Cliff" starts at night time regardless of value.
 
 ## Points Needed
 ### Range
