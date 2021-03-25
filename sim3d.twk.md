@@ -8,7 +8,7 @@ For the most part, this twk file is the top twk file which contains the class de
 ### Type
 Integer
 ### Description
-Effect is currently unknown.
+Affects the number of missions which can be spawned at any given time. Does not include the "invisible non-missions" of the UFO and speeders.
 
 ## Easy Interval (secs)
 ### Range
@@ -16,7 +16,7 @@ Effect is currently unknown.
 ### Type
 Floating Point
 ### Description
-Effect is currently unknown.
+Affects the rate at which missions are spawned. Does not include the "invisible non-missions" of the UFO and speeders.
 
 ## Interval Adj
 ### Range
