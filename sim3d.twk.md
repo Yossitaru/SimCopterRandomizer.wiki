@@ -8,7 +8,7 @@ For the most part, this twk file is the top twk file which contains the class de
 ### Type
 Integer
 ### Description
-Affects the number of missions which can be spawned at any given time. Does not include the "invisible non-missions" of the UFO and speeders.
+Affects the number of missions which can be spawned at any given time. Does not include the "invisible non-missions" of the UFO and speeders. A value of zero will prevent any missions from spawning regardless of individual city settings.
 
 ## Easy Interval (secs)
 ### Range
