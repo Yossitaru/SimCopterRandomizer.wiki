@@ -8,7 +8,7 @@ For the most part, this twk file is the top twk file which contains the class de
 ### Type
 Integer
 ### Description
-Affects the number of missions which can be spawned at any given time. Does not include the "invisible non-missions" of the UFO and speeders. A value of zero will prevent any missions from spawning regardless of individual city settings.
+Affects the number of missions which can be spawned at any given time. Does not include the "invisible non-missions" of the UFO and speeders. A value of zero will prevent any missions from spawning for the first several minutes.
 
 ## Easy Interval (secs)
 ### Range
@@ -24,7 +24,7 @@ Affects the rate at which missions are spawned. Does not include the "invisible 
 ### Type
 Floating Point
 ### Description
-Effect is currently unknown.
+Effect is currently unknown, but likely interacts with [Max Easy](#Max-Easy) and [Easy Interval (secs)](Easy-Interval-secs)
 
 ## UFO Money
 ### Range
