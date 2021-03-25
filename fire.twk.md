@@ -24,7 +24,7 @@ Effect is currently unknown.
 ### Type
 Floating Point
 ### Description
-Effect is currently unknown.
+Affects the length of time before burning out and destroying source objects. Is not an exact measure of time.
 
 ## SpreadInterval (secs)
 ### Range
@@ -48,4 +48,4 @@ Chance limiter for fire trying to spread. Lower numbers make spreading more like
 ### Type
 Floating Point
 ### Description
-Horizontal size of the fire. Affects the horizontal distance from the center of the fire from which you can hit it with water and begin to take damage. Does not influence how high fire can reach, see [Min Fire Alt](https://github.com/Yossitaru/SimCopterRandomizer/wiki/heli.twk#min-fire-alt) and [Max Fire Alt](https://github.com/Yossitaru/SimCopterRandomizer/wiki/heli.twk#max-fire-alt).
+Horizontal size of the fire. Affects the horizontal distance from the center of the fire from which you can hit it with water and begin to take damage. Does not influence how high fire can reach, see [Min Fire Alt](https://github.com/Yossitaru/SimCopterRandomizer/wiki/heli.twk#min-fire-alt) and [Max Fire Alt](https://github.com/Yossitaru/SimCopterRandomizer/wiki/heli.twk#max-fire-alt). This does not affect the visual aspects of fire.
