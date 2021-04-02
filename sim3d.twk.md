@@ -367,7 +367,7 @@ Points rewarded for successfully completing a speeder mission.
 ### Type
 Integer
 ### Description
-Money given when causing a speeder to stop.
+Points given when causing a speeder to stop.
 
 # Traffic Mission Labels
 ## End Jam Money
